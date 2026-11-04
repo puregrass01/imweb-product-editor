@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset='utf-8'><title>되돌리기 · 문제 해결</title><style>
+body{font-family:'Malgun Gothic',sans-serif;font-size:14px;line-height:1.75;color:#1d2433;margin:24px 32px 48px;background:#ffffff}
+h1{font-size:24px;margin:0 0 6px}
+h2{font-size:18px;margin:34px 0 8px;border-bottom:2px solid #1A1D23;padding-bottom:4px}
+h3{font-size:15px;margin:20px 0 4px}
+p{margin:6px 0}
+.lead{color:#5b6475;margin-bottom:12px}
+.n{color:#d62828;font-weight:bold}
+.box{border:1px solid #d0d5dd;background:#f7f8fa;padding:8px 14px;margin:12px 0}
+.tip{border:1px solid #9ccfb0;background:#eef8f1;padding:8px 14px;margin:12px 0}
+.warn{border:1px solid #f0c36d;background:#fff7e6;padding:8px 14px;margin:12px 0}
+.step{margin:26px 0 4px;font-size:16px;font-weight:bold}
+.no{background:#1A1D23;color:#ffffff;padding:1px 9px;margin-right:6px}
+table{border-collapse:collapse;margin:8px 0}
+td,th{border:1px solid #d0d5dd;padding:6px 10px;vertical-align:top;text-align:left}
+th{background:#f2f4f7}
+.cap{color:#667085;font-size:12px;margin:2px 0 14px}
+code{font-family:Consolas,monospace;background:#eef0f3;padding:0 4px}
+ul,ol{margin:6px 0 6px 0;padding-left:24px}
+li{margin:3px 0}
+</style></head><body><h1>되돌리기 · 문제 해결</h1><p class='lead'>잘못 적용했거나 화면에 안내가 떴을 때 이 장을 보세요.</p><h2>작업 되돌리기</h2><p><img src='img/15_작업내역.png' width='960' style='border:1px solid #d0d5dd'></p><p class='cap'>작업 내역 · 되돌리기 창</p><ol><li>위쪽 <b>작업 내역 · 되돌리기</b>를 눌러요.</li><li>목록(위)에서 되돌릴 작업을 눌러요. 아래에 그 작업의 상품별 결과가 나와요.</li><li><b>이 작업 되돌리기</b>를 눌러요. 적용 전 상태로 복구돼요.</li></ol><ul><li>되돌리기도 작업 내역에 남아서, 필요하면 다시 되돌릴 수 있어요.</li><li>적용한 뒤 <b>다시 수정된 상품은 덮어쓰지 않고 건너뛰어요.</b></li><li>적용 직후 일괄 수정 결과 화면에서는 <b>이번 작업 되돌리기</b>, 한 상품 알림에서는 <b>되돌리기</b> 링크로도 할 수 있어요.</li><li>백업 파일은 프로그램 폴더의 <code>backup</code> 폴더(설치하지 않은 PC는 <code>@프로그램 데이터(백업·캐시·사용방법)\backup</code>)에 있어요. 작업 내역에 없는 예전 백업은 <b>백업 파일에서 직접 복원…</b>으로 복원해요.</li><li>썸네일 기준 엑셀을 다른 파일로 바꿨다가 되돌리려면 <code>썸네일 매칭\이전판</code>에 보관된 파일을 <code>썸네일 매칭\상품 썸네일 매칭.xlsx</code> 이름으로 다시 복사해요.</li></ul><h2>자주 보는 안내와 해결 방법</h2><table><tr><th>화면에 이렇게 나와요</th><th>이렇게 하세요</th></tr><tr><td>아임웹에 연결하지 못했어요 / 저장된 정보로 작업 중</td><td>인터넷 연결과 API 키를 확인하고 <b>다시 시도</b> 또는 [새로고침]. 키는 [몰 설정…]에서 다시 등록할 수 있어요.</td></tr><tr><td>그 사이 아임웹에서 이미지(상세)가 바뀐 상품이라 덮어쓰지 않았어요</td><td>[새로고침]으로 최신 정보를 받은 뒤 그 상품만 다시 시도해요. 다른 마켓이면 그 마켓을 한 번 열어 새로고침해요.</td></tr><tr><td>파일이 너무 커요 (최대 10MB)</td><td>이미지를 줄이거나 JPG로 저장해서 다시 골라요.</td></tr><tr><td>파일을 찾을 수 없어요</td><td>이미지 파일이 옮겨졌는지 확인하고 다시 골라요. 입력 내용 보기에서 경로를 확인할 수 있어요.</td></tr><tr><td>확인 필요 N건은 아직 제외돼 있어요</td><td>‘썸네일 일괄 수정’ 장의 ‘확인 필요 항목 처리하기’를 보세요.</td></tr><tr><td>수정사항 적용 마켓이 ‘미등록’ / ‘미연결’</td><td>[몰 설정…]에서 그 마켓의 API 키를 등록해요.</td></tr><tr><td>수정사항 적용 마켓이 ‘저장본 없음’</td><td>그 마켓(위쪽 한국 · 미국 · 일본)을 한 번 열어 상품 정보를 저장해 둔 뒤 다시 와요.</td></tr><tr><td>매칭표 · 썸네일 기준 엑셀 · 양식을 저장하지 못했어요</td><td>엑셀에서 같은 파일이 열려 있어요. 닫고 다시 하세요.</td></tr><tr><td>불러온 표에 ‘썸네일 이미지명’ 열이 없어요</td><td>첫 줄의 열 이름이 양식(상품번호 · 상품명 · 세대 · 연식 · 썸네일 이미지명)과 다른지 확인해요. [엑셀 양식(예시) 받기…]로 받은 양식에 옮겨 적으면 확실해요.</td></tr><tr><td>엑셀에 적었는데 상품이 연결되지 않아요</td><td>상품번호가 숫자인지(‘예시)’ 줄은 적용되지 않아요), 지금 보고 있는 마켓의 상품번호인지, 고른 폴더에 같은 이름의 이미지 파일이 있는지 확인해요.</td></tr><tr><td>썸네일 기준 엑셀이 아직 없어요</td><td>프로그램 폴더의 <code>썸네일 매칭</code> 폴더에 <code>상품 썸네일 매칭.xlsx</code>를 두거나, 다른 엑셀을 고를 때 [기준으로 저장]을 눌러요.</td></tr><tr><td>이미지를 바꿨는데 쇼핑몰에서 그대로 보여요</td><td>브라우저 캐시일 수 있어요. 새로고침(Ctrl+F5)해서 확인해요.</td></tr><tr><td>프로그램이 멈췄거나 이상해요</td><td>프로그램 폴더의 <code>오류로그.txt</code> 내용을 알려 주세요.</td></tr></table><h2>작업을 잘 마치려면</h2><ul><li>처음 해 보는 작업은 <b>연습용 상품(2162)</b>이나 상품 1~2개로 먼저 해 보세요.</li><li>적용 전에 <b>미리보기 · 변경 전후 비교</b>를 꼭 보세요.</li><li>결과 화면에서 <b>건너뜀 · 실패</b>가 있는지 확인하세요.</li></ul></body></html>
